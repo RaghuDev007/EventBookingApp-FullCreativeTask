@@ -29,6 +29,37 @@ All API interactions are **fully mocked**, as per the assignment requirements.
   - Validations for empty name and invalid phone number
   - Booking confirmation
   - Success and error states handled gracefully
+ 
+## 📁 Project Structure
+
+```text
+fullcreativetask
+├── di
+│   └── AppModule.kt
+├── model
+│   ├── Booking.kt
+│   ├── CreateEventRequest.kt
+│   └── SlotDto.kt
+├── ui
+│   ├── MainActivity.kt
+│   ├── Screen.kt
+│   ├── customer
+│   │   └── BookingScreen.kt
+│   ├── home
+│   │   └── HomeScreen.kt
+│   └── slots
+│       └── SlotScreen.kt
+├── viewModel
+│   ├── BookingViewModel.kt
+│   ├── HomeViewModel.kt
+│   └── SlotViewModel.kt
+├── EventApi.kt
+├── EventRepository.kt
+├── EventRepositoryImpl.kt
+├── MockEventApi.kt
+├── UiState.kt
+└── EventBookingApp.kt
+
 
 ---
 
